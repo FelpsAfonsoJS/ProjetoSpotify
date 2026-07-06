@@ -4,17 +4,6 @@ Projeto desenvolvido com o objetivo de praticar os conceitos fundamentais de des
 
 A aplicação reproduz a interface inicial do Spotify, apresentando artistas e álbuns renderizados dinamicamente através do JavaScript.
 
----
-
-## 📸 Preview
-
-> Adicione aqui uma imagem ou GIF da aplicação.
-
-Exemplo:
-
-![Preview do Projeto](./img/preview.png)
-
----
 
 ## 🚀 Tecnologias utilizadas
 
